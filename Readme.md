@@ -4,7 +4,7 @@ Ph.D. Student @ [Visual AI Lab](https://sites.google.com/site/hgjeoncv/home), Yo
 AI Researcher | Computer Vision | Human-Centered AI
 
 [![Homepage](https://img.shields.io/badge/Homepage-255E63?logo=googlechrome&logoColor=white&style=flat-square)](https://jungyu0413.github.io/)
-[![CV](https://img.shields.io/badge/CV-6E40C9?logo=googledocs&logoColor=white&style=flat-square)](https://jungyu0413.github.io/JunGyu_Lee_CV.pdf?v=20261026)
+[![CV](https://img.shields.io/badge/CV-6E40C9?logo=googledocs&logoColor=white&style=flat-square)](https://jungyu0413.github.io/JunGyu_Lee_CV.pdf?v=20261127c)
 [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white&style=flat-square)](mailto:jungyu.lee@yonsei.ac.kr)
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-4285F4?logo=googlescholar&logoColor=white&style=flat-square)](https://scholar.google.com/citations?user=fAaH1PIAAAAJ&hl=ko)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white&style=flat-square)](https://www.linkedin.com/in/jungyu-lee-0315sb/)
@@ -21,6 +21,7 @@ I am a Ph.D. student in the Visual AI Lab at Yonsei University, advised by Prof.
 ---
 
 ## 📢 News
+- [2026.11] Our new work [ACG](https://jungyu0413.github.io/ACG/), the first attribute-aware crowd generation pipeline built on our CAT dataset, is under review; the project page is up 🎉
 - [2026.11] Our preprint [ε̃ (Epsilon Tilde)](https://arxiv.org/abs/2611.33816) on how initial noise biases diffusion-based action generation in vision-language-action models is now on arXiv, with code 🎉
 - [2026.10] Our preprint [Ctrl-CWM](https://arxiv.org/abs/2610.09438) on controllable crowd generation through world-model planning is now on arXiv, with code 🎉
 - [2026.10] Our preprint [MoRE](https://arxiv.org/abs/2610.07954) on language-based trajectory prediction is now on arXiv 🎉
@@ -37,13 +38,17 @@ I am a Ph.D. student in the Visual AI Lab at Yonsei University, advised by Prof.
 
 ## 📝 Publications
 ### Under Review
-- **[ε̃: Does Initial Noise Induce Directional Bias in Vision-Language-Action Models?](https://june65.github.io/Epsilon-Tilde/)**  
-  Initial noise induces a directional bias in diffusion-based VLA action generation that follows the noise's temporal mean. Antithetic-noise consistency in training and temporal-mean removal at inference make π0.5 and GR00T N1.7 robust to it, raising the real-robot success rate of π0.5 from 40% to 68%.  
-  [🌐 Project Page](https://june65.github.io/Epsilon-Tilde/) | [📝 arXiv](https://arxiv.org/abs/2611.33816) | [💻 Code](https://github.com/june65/Epsilon-Tilde)
+- **[Attribute-Aware Crowd Generation](https://jungyu0413.github.io/ACG/)**  
+  ACG is the first attribute-aware crowd generation pipeline. Trained on CAT, our dataset of attribute-annotated pedestrian trajectories with scene maps, it learns which pedestrians appear where in a scene and how age, mobility, accompanying children and phone use shape their motion; robot navigation policies trained on its crowds collide less.  
+  [🌐 Project Page](https://jungyu0413.github.io/ACG/) | [💻 Code](https://github.com/jungyu0413/ACG)
 
 - **[Controllable Crowd Generation through World-Model Planning](https://jungyu0413.github.io/Ctrl-CWM/)**  
   Ctrl-CWM is a controllable crowd world model that plans with imagined futures, so new user objectives can steer a simulated crowd at run time without retraining, including how pedestrians yield to or block a navigating robot.  
   [🌐 Project Page](https://jungyu0413.github.io/Ctrl-CWM/) | [📝 arXiv](https://arxiv.org/abs/2610.09438) | [💻 Code](https://github.com/jungyu0413/Ctrl-CWM)
+
+- **[ε̃: Does Initial Noise Induce Directional Bias in Vision-Language-Action Models?](https://june65.github.io/Epsilon-Tilde/)**  
+  Initial noise induces a directional bias in diffusion-based VLA action generation that follows the noise's temporal mean. Antithetic-noise consistency in training and temporal-mean removal at inference make π0.5 and GR00T N1.7 robust to it, raising the real-robot success rate of π0.5 from 40% to 68%.  
+  [🌐 Project Page](https://june65.github.io/Epsilon-Tilde/) | [📝 arXiv](https://arxiv.org/abs/2611.33816) | [💻 Code](https://github.com/june65/Epsilon-Tilde)
 
 - **[Revisiting Numerical Forecasting Models for Language-Based Trajectory Prediction](https://jungyu0413.github.io/MoRE/)**  
   MoRE builds on a pretrained language-based forecasting architecture and refines it using rewards from numerical experts.  
