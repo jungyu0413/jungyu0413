@@ -21,6 +21,7 @@ I am a Ph.D. student in the Visual AI Lab at Yonsei University, advised by Prof.
 ---
 
 ## 📢 News
+- [2026.11] Our preprint [ε̃ (Epsilon Tilde)](https://arxiv.org/abs/2611.33816) on how initial noise biases diffusion-based action generation in vision-language-action models is now on arXiv, with code 🎉
 - [2026.10] Our preprint [Ctrl-CWM](https://arxiv.org/abs/2610.09438) on controllable crowd generation through world-model planning is now on arXiv, with code 🎉
 - [2026.10] Our preprint [MoRE](https://arxiv.org/abs/2610.07954) on language-based trajectory prediction is now on arXiv 🎉
 - [2026.10] Our preprint [IORA](https://arxiv.org/abs/2610.30969) on support-aware grasp synthesis for immobilizing irregular objects with low-DoF robot hands is now on arXiv 🎉
@@ -36,6 +37,10 @@ I am a Ph.D. student in the Visual AI Lab at Yonsei University, advised by Prof.
 
 ## 📝 Publications
 ### Under Review
+- **[ε̃: Does Initial Noise Induce Directional Bias in Vision-Language-Action Models?](https://june65.github.io/Epsilon-Tilde/)**  
+  Initial noise induces a directional bias in diffusion-based VLA action generation that follows the noise's temporal mean. Antithetic-noise consistency in training and temporal-mean removal at inference make π0.5 and GR00T N1.7 robust to it, raising the real-robot success rate of π0.5 from 40% to 68%.  
+  [🌐 Project Page](https://june65.github.io/Epsilon-Tilde/) | [📝 arXiv](https://arxiv.org/abs/2611.33816) | [💻 Code](https://github.com/june65/Epsilon-Tilde)
+
 - **[Controllable Crowd Generation through World-Model Planning](https://jungyu0413.github.io/Ctrl-CWM/)**  
   Ctrl-CWM is a controllable crowd world model that plans with imagined futures, so new user objectives can steer a simulated crowd at run time without retraining, including how pedestrians yield to or block a navigating robot.  
   [🌐 Project Page](https://jungyu0413.github.io/Ctrl-CWM/) | [📝 arXiv](https://arxiv.org/abs/2610.09438) | [💻 Code](https://github.com/jungyu0413/Ctrl-CWM)
