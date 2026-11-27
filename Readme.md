@@ -37,7 +37,7 @@ I am a Ph.D. student in the Visual AI Lab at Yonsei University, advised by Prof.
 ## 📝 Publications
 ### Under Review
 - **[Controllable Crowd Generation through World-Model Planning](https://jungyu0413.github.io/Ctrl-CWM/)**  
-  Ctrl-CWM is a controllable crowd world model that plans with imagined futures, so new user objectives can steer a simulated crowd at run time without retraining.  
+  Ctrl-CWM is a controllable crowd world model that plans with imagined futures, so new user objectives can steer a simulated crowd at run time without retraining, including how pedestrians yield to or block a navigating robot.  
   [🌐 Project Page](https://jungyu0413.github.io/Ctrl-CWM/) | [📝 arXiv](https://arxiv.org/abs/2610.09438) | [💻 Code](https://github.com/jungyu0413/Ctrl-CWM)
 
 - **[Revisiting Numerical Forecasting Models for Language-Based Trajectory Prediction](https://jungyu0413.github.io/MoRE/)**  
