@@ -22,7 +22,6 @@ I am a Ph.D. student in the Visual AI Lab at Yonsei University, advised by Prof.
 
 ## 📢 News
 - [2026.11] Our preprint [ACG](https://arxiv.org/abs/2611.37014) on attribute-aware crowd generation, with our CAT dataset of attribute-annotated pedestrian trajectories, is now on arXiv, with code 🎉
-- [2026.11] A revised version of [Ctrl-CWM](https://arxiv.org/abs/2610.09438) with robot navigation experiments is now on arXiv 🎉
 - [2026.11] Our preprint [ε̃ (Epsilon Tilde)](https://arxiv.org/abs/2611.33816) on how initial noise biases diffusion-based action generation in vision-language-action models is now on arXiv, with code 🎉
 - [2026.10] Our preprint [Ctrl-CWM](https://arxiv.org/abs/2610.09438) on controllable crowd generation through world-model planning is now on arXiv, with code 🎉
 - [2026.10] Our preprint [MoRE](https://arxiv.org/abs/2610.07954) on language-based trajectory prediction is now on arXiv 🎉
