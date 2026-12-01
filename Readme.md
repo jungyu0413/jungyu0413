@@ -4,7 +4,7 @@ Ph.D. Student @ [Visual AI Lab](https://sites.google.com/site/hgjeoncv/home), Yo
 AI Researcher | Computer Vision | Human-Centered AI
 
 [![Homepage](https://img.shields.io/badge/Homepage-255E63?logo=googlechrome&logoColor=white&style=flat-square)](https://jungyu0413.github.io/)
-[![CV](https://img.shields.io/badge/CV-6E40C9?logo=googledocs&logoColor=white&style=flat-square)](https://jungyu0413.github.io/JunGyu_Lee_CV.pdf?v=20261201)
+[![CV](https://img.shields.io/badge/CV-6E40C9?logo=googledocs&logoColor=white&style=flat-square)](https://jungyu0413.github.io/JunGyu_Lee_CV.pdf?v=20261201b)
 [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white&style=flat-square)](mailto:jungyu.lee@yonsei.ac.kr)
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-4285F4?logo=googlescholar&logoColor=white&style=flat-square)](https://scholar.google.com/citations?user=fAaH1PIAAAAJ&hl=ko)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white&style=flat-square)](https://www.linkedin.com/in/jungyu-lee-0315sb/)
@@ -21,6 +21,7 @@ I am a Ph.D. student in the Visual AI Lab at Yonsei University, advised by Prof.
 ---
 
 ## 📢 News
+- [2026.11] Our paper SGP-TTA was accepted at AAAI 2027 🎉
 - [2026.11] Our preprint [ACG](https://arxiv.org/abs/2611.37014) on attribute-aware crowd generation, with our CAT dataset of attribute-annotated pedestrian trajectories, is now on arXiv, with code 🎉
 - [2026.11] Our preprint [ε̃ (Epsilon Tilde)](https://arxiv.org/abs/2611.33816) on how initial noise biases diffusion-based action generation in vision-language-action models is now on arXiv, with code 🎉
 - [2026.10] Our preprint [Ctrl-CWM](https://arxiv.org/abs/2610.09438) on controllable crowd generation through world-model planning is now on arXiv, with code 🎉
@@ -58,11 +59,12 @@ I am a Ph.D. student in the Visual AI Lab at Yonsei University, advised by Prof.
   Support-aware grasp synthesis that lets a low-DoF coupled robot hand immobilize irregular objects by using the tabletop as a load-bearing contact, demonstrated in real cooking tasks.  
   [🌐 Project Page](https://sanghunhan92.github.io/conference/IORA/) | [📝 arXiv](https://arxiv.org/abs/2610.30969)
 
+### International Conferences
 - **[Skeleton-Guided Progressive Test-Time Adaptation for Thin Curvilinear Structures](https://boa-jang.github.io/SGP-TTA/)**  
+  *AAAI, 2027*  
   Test-time adaptation for thin vessel and road segmentation under cross-modality shifts, adapting only batch-norm layers with progressive statistics blending and skeleton-guided consensus recall.  
   [🌐 Project Page](https://boa-jang.github.io/SGP-TTA/) | [📝 arXiv](https://arxiv.org/abs/2610.11104) | [💻 Code](https://github.com/Boa-Jang/SGPTTA)
 
-### International Conferences
 - **[ComPose: When to Trust Hands for Object Pose Tracking](https://jsshin.com/ComPose/)**  
   *NeurIPS, 2026*  
   A 6DoF object pose tracking framework that treats the grasping hand as a complementary cue rather than an occluder, enabling robust tracking from RGB video under heavy hand occlusion.  
