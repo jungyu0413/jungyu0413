@@ -15,8 +15,36 @@ AI Researcher | Computer Vision | Human-Centered AI
 
 I am a Ph.D. student in the Visual AI Lab at Yonsei University, advised by Prof. Hae-Gon Jeon. My research focuses on building human-centered AI systems that understand and predict complex human movements and behaviors. My ultimate goal is to develop AI technologies that genuinely help people and contribute to society through meaningful, human-focused research.
 
-- 🔭 Current Research: Crowd Generation, Social Robot Navigation, World Models.
-- 🌱 Previous Focus: Facial Expression Recognition (FER), Face Recognition, Medical Image Analysis, and real-time vision-based applications.
+---
+
+## 🔬 Research Interests
+
+<table>
+  <tr>
+    <td align="center" width="25%" valign="top">
+      <a href="https://jungyu0413.github.io/#interests"><img src="https://jungyu0413.github.io/interests/crowd-generation.jpg" alt="Crowd Generation" width="100%"></a><br>
+      <b>Crowd Generation</b><br>
+      <sub>Attribute-Aware Crowd Simulation, Pedestrian Behavior Modeling, Trajectory Datasets</sub>
+    </td>
+    <td align="center" width="25%" valign="top">
+      <a href="https://jungyu0413.github.io/#interests"><img src="https://jungyu0413.github.io/interests/robot-navigation.jpg" alt="Social Robot Navigation" width="100%"></a><br>
+      <b>Social Robot Navigation</b><br>
+      <sub>Robot Navigation in Crowds, Human Trajectory Prediction, Human-Robot Interaction</sub>
+    </td>
+    <td align="center" width="25%" valign="top">
+      <a href="https://jungyu0413.github.io/#interests"><img src="https://jungyu0413.github.io/interests/world-models.jpg" alt="World Models" width="100%"></a><br>
+      <b>World Models</b><br>
+      <sub>World-Model Planning, Controllable Simulation, Embodied AI</sub>
+    </td>
+    <td align="center" width="25%" valign="top">
+      <a href="https://jungyu0413.github.io/#interests"><img src="https://jungyu0413.github.io/interests/visual-recognition.jpg" alt="Facial Expression Recognition" width="100%"></a><br>
+      <b>Facial Expression Recognition</b><br>
+      <sub>Label Ambiguity &amp; Noisy Labels, Video-based FER, Facial Behavior Analysis</sub>
+    </td>
+  </tr>
+</table>
+
+Earlier work also covered face recognition, medical image analysis, and real-time vision applications.
 
 ---
 
