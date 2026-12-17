@@ -49,6 +49,7 @@ Earlier work also covered face recognition, medical image analysis, and real-tim
 ---
 
 ## 📢 News
+- [2026.12] Our paper MoRE was accepted at ICLR 2027 🎉
 - [2026.11] Our paper SGP-TTA was accepted at AAAI 2027 🎉
 - [2026.11] Our preprint [ACG](https://arxiv.org/abs/2611.37014) on attribute-aware crowd generation, with our CAT dataset of attribute-annotated pedestrian trajectories, is now on arXiv, with code 🎉
 - [2026.11] Our preprint [ε̃ (Epsilon Tilde)](https://arxiv.org/abs/2611.33816) on how initial noise biases diffusion-based action generation in vision-language-action models is now on arXiv, with code 🎉
@@ -79,15 +80,16 @@ Earlier work also covered face recognition, medical image analysis, and real-tim
   Initial noise induces a directional bias in diffusion-based VLA action generation that follows the noise's temporal mean. Antithetic-noise consistency in training and temporal-mean removal at inference make π0.5 and GR00T N1.7 robust to it, raising the real-robot success rate of π0.5 from 40% to 68%.  
   [🌐 Project Page](https://june65.github.io/Epsilon-Tilde/) | [📝 arXiv](https://arxiv.org/abs/2611.33816) | [💻 Code](https://github.com/june65/Epsilon-Tilde)
 
-- **[Revisiting Numerical Forecasting Models for Language-Based Trajectory Prediction](https://jungyu0413.github.io/MoRE/)**  
-  MoRE builds on a pretrained language-based forecasting architecture and refines it using rewards from numerical experts.  
-  [🌐 Project Page](https://jungyu0413.github.io/MoRE/) | [📝 arXiv](https://arxiv.org/abs/2610.07954) | [💻 Code](https://github.com/jungyu0413/MoRE)
-
 - **[IORA: Irregular Object Immobilization under Restricted Actuation](https://sanghunhan92.github.io/conference/IORA/)**  
   Support-aware grasp synthesis that lets a low-DoF coupled robot hand immobilize irregular objects by using the tabletop as a load-bearing contact, demonstrated in real cooking tasks.  
   [🌐 Project Page](https://sanghunhan92.github.io/conference/IORA/) | [📝 arXiv](https://arxiv.org/abs/2610.30969)
 
 ### International Conferences
+- **[Revisiting Numerical Forecasting Models for Language-Based Trajectory Prediction](https://jungyu0413.github.io/MoRE/)**  
+  *ICLR, 2027*  
+  MoRE builds on a pretrained language-based forecasting architecture and refines it using rewards from numerical experts.  
+  [🌐 Project Page](https://jungyu0413.github.io/MoRE/) | [📝 arXiv](https://arxiv.org/abs/2610.07954) | [💻 Code](https://github.com/jungyu0413/MoRE)
+
 - **[Skeleton-Guided Progressive Test-Time Adaptation for Thin Curvilinear Structures](https://boa-jang.github.io/SGP-TTA/)**  
   *AAAI, 2027*  
   Test-time adaptation for thin vessel and road segmentation under cross-modality shifts, adapting only batch-norm layers with progressive statistics blending and skeleton-guided consensus recall.  
