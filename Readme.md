@@ -21,30 +21,25 @@ I am a Ph.D. student in the Visual AI Lab at Yonsei University, advised by Prof.
 
 <table>
   <tr>
-    <td align="center" width="25%" valign="top">
+    <td align="center" width="33%" valign="top">
       <a href="https://jungyu0413.github.io/#interests"><img src="https://jungyu0413.github.io/interests/crowd-generation.jpg" alt="Crowd Generation" width="100%"></a><br>
       <b>Crowd Generation</b><br>
       <sub>Attribute-Aware Crowd Simulation, Pedestrian Behavior Modeling, Trajectory Datasets</sub>
     </td>
-    <td align="center" width="25%" valign="top">
+    <td align="center" width="33%" valign="top">
       <a href="https://jungyu0413.github.io/#interests"><img src="https://jungyu0413.github.io/interests/robot-navigation.jpg" alt="Social Robot Navigation" width="100%"></a><br>
       <b>Social Robot Navigation</b><br>
       <sub>Robot Navigation in Crowds, Human Trajectory Prediction, Human-Robot Interaction</sub>
     </td>
-    <td align="center" width="25%" valign="top">
+    <td align="center" width="33%" valign="top">
       <a href="https://jungyu0413.github.io/#interests"><img src="https://jungyu0413.github.io/interests/world-models.jpg" alt="World Models" width="100%"></a><br>
       <b>World Models</b><br>
       <sub>World-Model Planning, Controllable Simulation, Embodied AI</sub>
     </td>
-    <td align="center" width="25%" valign="top">
-      <a href="https://jungyu0413.github.io/#interests"><img src="https://jungyu0413.github.io/interests/medical-imaging.jpg" alt="Medical Image Analysis" width="100%"></a><br>
-      <b>Medical Image Analysis</b><br>
-      <sub>Ultrasound &amp; CT Segmentation, Test-Time Adaptation, 3D Reconstruction</sub>
-    </td>
   </tr>
 </table>
 
-Earlier work also covered facial expression recognition and real-time vision applications.
+Earlier work also covered facial expression recognition, medical image analysis, and real-time vision applications.
 
 ---
 
